@@ -1,5 +1,5 @@
-- SANDIP // CYBER LAB
+* SANDIP // CYBER LAB
   
-Initializing Sandip's Tech Workspace...
+- Initializing Sandip's Tech Workspace...
 
-Think. Build. Secure. Repeat
+- Think. Build. Secure. Repeat
